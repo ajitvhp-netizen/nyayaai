@@ -120,4 +120,19 @@
     "source_type": "Government-hosted judgment PDF",
     "verification_status": "Judgment source identified; Hindi summaries require paragraph-wise legal review"
   }
+
+{
+  "part": "Part B",
+  "section": "IV",
+  "heading": "Date from which Maintenance to be awarded",
+  "judgment_paragraphs": "Section IV",
+  "legal_provision": "Section 125(2), Code of Criminal Procedure, 1973",
+  "hindi_principles": [
+    "CrPC की धारा 125(2) के अनुसार मजिस्ट्रेट भरण-पोषण आदेश को आदेश की तारीख से या आवेदन दाखिल करने की तारीख से प्रभावी कर सकता है।",
+    "सर्वोच्च न्यायालय ने निर्देश दिया कि भरण-पोषण के सभी मामलों में सामान्यतः आवेदन दाखिल करने की तारीख से भरण-पोषण दिया जाएगा।",
+    "इस निर्देश का उद्देश्य न्यायिक कार्यवाही में लगने वाले समय के कारण आश्रित पक्ष को होने वाली आर्थिक कठिनाई से बचाना है।"
+  ],
+  "source_reference": "Rajnesh v. Neha & Anr., 2020 INSC 631, Part B, Section IV",
+  "verification_status": "Compared with original judgment text"
+}
 ]
