@@ -13,7 +13,8 @@
       "Section 125 CrPC",
       "Protection of Women from Domestic Violence Act, 2005",
       "Hindu Marriage Act, 1955",
-      "Hindu Adoptions and Maintenance Act, 1956"
+      "Hindu Adoptions and Maintenance Act, 1956",
+      "Special Marriage Act, 1954"
     ],
     "judges": [
       "Justice Indu Malhotra",
@@ -24,10 +25,39 @@
       "Interim maintenance",
       "Criteria for determining maintenance",
       "Date from which maintenance is payable",
-      "Enforcement of maintenance orders"
+      "Enforcement of maintenance orders",
+      "Disclosure of assets and liabilities"
     ],
-    "source_url": "https://cdnbbsr.s3waas.gov.in/s3ec04e0126439e08ddfbdf4faa952dc91/uploads/2024/07/2024072220.pdf",
+    "important_sections": [
+      {
+        "part": "Part B - Section I",
+        "topic": "Overlapping Jurisdictions",
+        "hindi_summary": "यदि पक्षकारों के बीच अलग-अलग कानूनों के अंतर्गत भरण-पोषण की कार्यवाहियाँ चल रही हैं, तो पहले से चल रही या पारित कार्यवाही की जानकारी संबंधित न्यायालय को दी जानी चाहिए।"
+      },
+      {
+        "part": "Part B - Section II",
+        "topic": "Interim Maintenance",
+        "hindi_summary": "न्यायालय को अंतरिम भरण-पोषण के आवेदन पर शीघ्र निर्णय करने का प्रयास करना चाहिए। निर्णय में पक्षकारों की आय, आर्थिक स्थिति और आवश्यकताओं को ध्यान में रखा जाना चाहिए।"
+      },
+      {
+        "part": "Part B - Section III",
+        "topic": "Quantum of Maintenance",
+        "hindi_summary": "भरण-पोषण की राशि तय करते समय दोनों पक्षों की आय, संपत्ति, आवश्यक खर्च, सामाजिक स्थिति, आश्रितों और अन्य प्रासंगिक परिस्थितियों पर विचार किया जाना चाहिए।"
+      },
+      {
+        "part": "Part B - Section IV",
+        "topic": "Date of Maintenance",
+        "hindi_summary": "सामान्य निर्देश के अनुसार भरण-पोषण आवेदन दाखिल करने की तारीख से दिया जाना चाहिए।"
+      },
+      {
+        "part": "Part B - Section V",
+        "topic": "Enforcement of Maintenance",
+        "hindi_summary": "भरण-पोषण के आदेशों का प्रभावी अनुपालन सुनिश्चित करने के लिए न्यायालयों को उचित कानूनी प्रक्रिया अपनानी चाहिए।"
+      }
+    ],
+    "overall_hindi_summary": "सर्वोच्च न्यायालय ने भरण-पोषण से संबंधित विभिन्न कानूनों के अंतर्गत चलने वाली कार्यवाहियों में एकरूपता लाने के लिए व्यापक दिशानिर्देश जारी किए। न्यायालय ने संपत्ति और देनदारियों के खुलासे, अंतरिम भरण-पोषण, राशि निर्धारित करने के मापदंड, आवेदन दाखिल करने की तारीख से भरण-पोषण और आदेशों के प्रवर्तन पर महत्वपूर्ण निर्देश दिए।",
+    "source_url": "https://cdnbbsr.s3waas.gov.in/s3ec030cd6a652ed1f7811192db1f700c8/uploads/2023/11/2023111681.pdf",
     "source_type": "Government-hosted judgment PDF",
-    "verification_status": "Source identified; metadata requires review"
+    "verification_status": "Judgment source identified; Hindi summaries require paragraph-wise legal review"
   }
 ]
