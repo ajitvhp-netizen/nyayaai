@@ -4,13 +4,13 @@
     "id": 1,
     "case_title": "Rajnesh v. Neha & Anr.",
     "court": "Supreme Court of India",
-    "case_number": "Criminal Appeal No. 730 of 2020",
+    "case_number": "Criminal Appeal No. 730 of 2020 (arising out of SLP (Crl.) No. 9503 of 2018)",
     "decision_date": "2020-11-04",
     "neutral_citation": "2020 INSC 631",
     "subject": "Family Law",
     "sub_subject": "Maintenance",
     "legal_provisions": [
-      "Section 125 CrPC",
+      "Section 125, Code of Criminal Procedure, 1973",
       "Protection of Women from Domestic Violence Act, 2005",
       "Hindu Marriage Act, 1955",
       "Hindu Adoptions and Maintenance Act, 1956",
@@ -32,212 +32,150 @@
       {
         "part": "Part B - Section I",
         "topic": "Overlapping Jurisdictions",
-        "hindi_summary": "यदि पक्षकारों के बीच अलग-अलग कानूनों के अंतर्गत भरण-पोषण की कार्यवाहियाँ चल रही हैं, तो पहले से चल रही या पारित कार्यवाही की जानकारी संबंधित न्यायालय को दी जानी चाहिए।"
+        "hindi_summary": "अलग-अलग कानूनों के अंतर्गत चल रही भरण-पोषण कार्यवाहियों और पहले पारित आदेशों का खुलासा संबंधित न्यायालय के समक्ष किया जाना चाहिए।"
       },
       {
         "part": "Part B - Section II",
         "topic": "Interim Maintenance",
-        "hindi_summary": "न्यायालय को अंतरिम भरण-पोषण के आवेदन पर शीघ्र निर्णय करने का प्रयास करना चाहिए। निर्णय में पक्षकारों की आय, आर्थिक स्थिति और आवश्यकताओं को ध्यान में रखा जाना चाहिए।"
+        "hindi_summary": "अंतरिम भरण-पोषण के आवेदन पर शीघ्र निर्णय किया जाना चाहिए। पक्षकारों की आय, आर्थिक स्थिति और आवश्यकताओं पर विचार किया जाना चाहिए।"
       },
       {
         "part": "Part B - Section III",
         "topic": "Quantum of Maintenance",
-        "hindi_summary": "भरण-पोषण की राशि तय करते समय दोनों पक्षों की आय, संपत्ति, आवश्यक खर्च, सामाजिक स्थिति, आश्रितों और अन्य प्रासंगिक परिस्थितियों पर विचार किया जाना चाहिए।"
+        "hindi_summary": "राशि तय करते समय दोनों पक्षों की आर्थिक और सामाजिक स्थिति, आवश्यक खर्च, आश्रितों, आय और अन्य प्रासंगिक परिस्थितियों पर विचार किया जाना चाहिए।"
       },
       {
         "part": "Part B - Section IV",
         "topic": "Date of Maintenance",
-        "hindi_summary": "सामान्य निर्देश के अनुसार भरण-पोषण आवेदन दाखिल करने की तारीख से दिया जाना चाहिए।"
+        "hindi_summary": "सर्वोच्च न्यायालय का सामान्य निर्देश है कि भरण-पोषण आवेदन दाखिल करने की तारीख से दिया जाए।"
       },
       {
         "part": "Part B - Section V",
         "topic": "Enforcement of Maintenance",
-        "hindi_summary": "भरण-पोषण के आदेशों का प्रभावी अनुपालन सुनिश्चित करने के लिए न्यायालयों को उचित कानूनी प्रक्रिया अपनानी चाहिए।"
+        "hindi_summary": "भरण-पोषण आदेश का प्रवर्तन संबंधित अधिनियम और लागू निष्पादन प्रक्रिया के अनुसार कराया जा सकता है।"
       }
     ],
-    
-"source_references": [
-  {
-    "part": "Part B",
-    "section": "I",
-    "heading": "Issue of Overlapping Jurisdictions",
-    "printed_page": "8 onwards",
-    "paragraph_number": null,
-    "reference_note": "Official PDF में इस अनुभाग के अनुच्छेद क्रमांकित नहीं हैं।",
-    "hindi_principle": "अलग-अलग कानूनों के अंतर्गत भरण-पोषण के दावे किए जा सकते हैं। पहले से दिए गए भरण-पोषण की राशि को बाद की कार्यवाही में ध्यान में रखकर समायोजन या Set-off पर विचार किया जाना चाहिए।"
+    "source_references": [
+      {
+        "part": "Part B",
+        "section": "I",
+        "heading": "Issue of Overlapping Jurisdictions",
+        "paragraph_number": null,
+        "reference_note": "इस अनुभाग के लिए अलग-अलग अनुच्छेद क्रमांक यहां दर्ज नहीं किए गए हैं।",
+        "hindi_principle": "अलग-अलग कानूनों के अंतर्गत भरण-पोषण के दावे किए जा सकते हैं। पहले से दिए गए भरण-पोषण की राशि को बाद की कार्यवाही में ध्यान में रखकर समायोजन या Set-off पर विचार किया जाना चाहिए।",
+        "verification_status": "Summary requires paragraph-wise review"
+      },
+      {
+        "part": "Part B",
+        "section": "II",
+        "heading": "Payment of Interim Maintenance",
+        "paragraphs": [
+          "(i)",
+          "(ii)",
+          "(iii)",
+          "(iv)",
+          "(v)",
+          "(vi)",
+          "(vii)",
+          "(viii)",
+          "(ix)",
+          "(x)",
+          "(xi)"
+        ],
+        "hindi_principles": [
+          "अंतरिम भरण-पोषण के आवेदन का यथासंभव नोटिस की तामील से 60 दिनों के भीतर निस्तारण किया जाना चाहिए, जहाँ संबंधित वैधानिक प्रावधान लागू हो।",
+          "आवेदक को अपनी संपत्ति, आय और देनदारियों का शपथपत्र दाखिल करना चाहिए।",
+          "प्रतिवादी को अधिकतम चार सप्ताह में जवाब और अपना शपथपत्र दाखिल करना चाहिए।",
+          "शपथपत्र दाखिल करने के लिए सामान्यतः दो से अधिक अवसर नहीं दिए जाने चाहिए।",
+          "अनुचित विलंब की स्थिति में न्यायालय उचित प्रक्रिया अपना सकता है।",
+          "अंतरिम भरण-पोषण आवेदन का कारणयुक्त आदेश चार से छह महीने के भीतर करने का प्रयास किया जाना चाहिए।"
+        ],
+        "verification_status": "Summary requires paragraph-wise review"
+      },
+      {
+        "part": "Part B",
+        "section": "III",
+        "heading": "Criteria for determining quantum of maintenance",
+        "judgment_paragraphs": "77 onwards; exact range to be checked",
+        "hindi_principles": [
+          "भरण-पोषण की राशि निर्धारित करने का कोई निश्चित या यांत्रिक फार्मूला नहीं है।",
+          "न्यायालय पक्षकारों की सामाजिक स्थिति, पत्नी और आश्रित बच्चों की आवश्यकताओं, शिक्षा, योग्यता, स्वतंत्र आय और जीवन-स्तर पर विचार करेगा।",
+          "यह विचारणीय है कि पत्नी ने परिवार या बच्चों की देखभाल के लिए रोजगार के अवसरों का त्याग किया था या नहीं।",
+          "पति की वास्तविक आय, आर्थिक क्षमता, उचित खर्च, आश्रित परिवारजन, देनदारियाँ और महँगाई को ध्यान में रखा जाएगा।",
+          "राशि उचित होनी चाहिए और दोनों पक्षों की परिस्थितियों का संतुलन रखना चाहिए।",
+          "Hindu Adoptions and Maintenance Act की धारा 23 तथा Domestic Violence Act की धारा 20(2) के प्रासंगिक मानदंडों पर विचार किया जा सकता है।"
+        ],
+        "verification_status": "Paragraph range and propositions require legal review"
+      },
+      {
+        "part": "Part B",
+        "section": "IV",
+        "heading": "Date from which Maintenance to be awarded",
+        "legal_provision": "Section 125(2), Code of Criminal Procedure, 1973",
+        "hindi_principles": [
+          "CrPC की धारा 125(2) के अनुसार मजिस्ट्रेट भरण-पोषण आदेश को आदेश की तारीख से या आवेदन दाखिल करने की तारीख से प्रभावी कर सकता है।",
+          "सर्वोच्च न्यायालय ने निर्देश दिया कि भरण-पोषण सामान्यतः आवेदन दाखिल करने की तारीख से दिया जाएगा।"
+        ],
+        "verification_status": "Summary entered; exact paragraph reference to be checked"
+      },
+      {
+        "part": "Part B",
+        "section": "V",
+        "heading": "Enforcement of orders of maintenance",
+        "legal_provisions": [
+          "Section 28A, Hindu Marriage Act, 1955",
+          "Section 20(6), Protection of Women from Domestic Violence Act, 2005",
+          "Section 128, Code of Criminal Procedure, 1973",
+          "Section 125(3), Code of Criminal Procedure, 1973",
+          "Sections 51, 55, 58, 60 and Order XXI, Code of Civil Procedure, 1908"
+        ],
+        "hindi_principles": [
+          "भरण-पोषण के आदेश का निष्पादन संबंधित अधिनियम के प्रावधानों के अनुसार किया जा सकता है।",
+          "Domestic Violence Act के अंतर्गत मौद्रिक राहत के आदेश के प्रवर्तन के लिए धारा 20(6) का सहारा लिया जा सकता है।",
+          "CrPC की धारा 125 के अंतर्गत आदेश का अनुपालन न होने पर धारा 125(3) के अनुसार वसूली की प्रक्रिया अपनाई जा सकती है।",
+          "भरण-पोषण आदेश का प्रवर्तन, जहाँ लागू हो, CPC की धन-डिक्री निष्पादन प्रक्रिया से भी किया जा सकता है।"
+        ],
+        "important_caution": "किसी भी प्रवर्तन उपाय की उपलब्धता संबंधित अधिनियम और आदेश के प्रकार पर निर्भर करेगी।",
+        "verification_status": "Summary entered; exact propositions require legal review"
+      },
+      {
+        "part": "Part B",
+        "section": "VI",
+        "heading": "Final Directions",
+        "constitutional_provision": "Article 142, Constitution of India",
+        "directions": [
+          {
+            "clause": "(a)",
+            "topic": "Overlapping Jurisdiction",
+            "hindi_summary": "पहले की कार्यवाही में दी गई राशि का समायोजन किया जा सकता है; आवेदक को पिछली कार्यवाही और आदेशों का खुलासा करना होगा।"
+          },
+          {
+            "clause": "(b)",
+            "topic": "Disclosure of Assets and Liabilities",
+            "hindi_summary": "सभी भरण-पोषण कार्यवाहियों में दोनों पक्षों को निर्धारित प्रारूप के अनुसार संपत्ति और देनदारियों का शपथपत्र दाखिल करना होगा।"
+          },
+          {
+            "clause": "(c)",
+            "topic": "Criteria for Quantum of Maintenance",
+            "hindi_summary": "न्यायालय Part B Section III में बताए गए मानदंडों पर विचार करेगा; ये मानदंड संपूर्ण सूची नहीं हैं।"
+          },
+          {
+            "clause": "(d)",
+            "topic": "Date of Maintenance",
+            "hindi_summary": "भरण-पोषण सामान्यतः आवेदन दाखिल करने की तारीख से दिया जाएगा।"
+          },
+          {
+            "clause": "(e)",
+            "topic": "Enforcement and Execution",
+            "hindi_summary": "भरण-पोषण आदेश का प्रवर्तन, जहाँ लागू हो, HMA की धारा 28A, DV Act की धारा 20(6), CrPC की धारा 128 तथा CPC के निष्पादन संबंधी प्रावधानों के अनुसार किया जा सकता है।"
+          }
+        ],
+        "verification_status": "Summary entered; verify against official PDF"
+      }
+    ],
+    "overall_hindi_summary": "सर्वोच्च न्यायालय ने भरण-पोषण से संबंधित विभिन्न कानूनों के अंतर्गत चलने वाली कार्यवाहियों में एकरूपता लाने के लिए दिशानिर्देश जारी किए। न्यायालय ने संपत्ति और देनदारियों के खुलासे, अंतरिम भरण-पोषण, राशि निर्धारित करने के मानदंड, आवेदन दाखिल करने की तारीख से भरण-पोषण और आदेशों के प्रवर्तन पर निर्देश दिए।",
+    "source_url": "https://api.sci.gov.in/supremecourt/2018/37875/37875_2018_39_1501_24602_Judgement_04-Nov-2020.pdf",
+    "source_type": "Supreme Court of India official judgment PDF",
+    "verification_status": "JSON structure corrected; legal summaries and paragraph/page references require paragraph-wise legal review"
   }
-
-{
-  "part": "Part B",
-  "section": "II",
-  "heading": "Payment of Interim Maintenance",
-  "printed_pages": "31-36",
-  "paragraphs": [
-    "(i)",
-    "(ii)",
-    "(iii)",
-    "(iv)",
-    "(v)",
-    "(vi)",
-    "(vii)",
-    "(viii)",
-    "(ix)",
-    "(x)",
-    "(xi)"
- 
-{
-  "part": "Part B",
-  "section": "III",
-  "heading": "Criteria for determining quantum of maintenance",
-  "judgment_paragraphs": "77 onwards",
-  "hindi_principles": [
-    "भरण-पोषण की राशि निर्धारित करने का कोई निश्चित या यांत्रिक फार्मूला नहीं है। इसका उद्देश्य आश्रित जीवनसाथी को अभाव और दरिद्रता से बचाना है, न कि दूसरे पक्ष को दंडित करना।",
-    "न्यायालय पक्षकारों की सामाजिक स्थिति, पत्नी और आश्रित बच्चों की उचित आवश्यकताओं, शिक्षा, योग्यता, स्वतंत्र आय और वैवाहिक घर में प्राप्त जीवन-स्तर पर विचार करेगा।",
-    "यह भी विचारणीय है कि पत्नी ने परिवार, बच्चों या वृद्ध सदस्यों की देखभाल के लिए अपने रोजगार के अवसरों का त्याग किया था या नहीं।",
-    "पति की वास्तविक आय, आर्थिक क्षमता, स्वयं के उचित खर्च, कानूनी रूप से आश्रित परिवारजन, देनदारियाँ, जीवन-स्तर और महँगाई को ध्यान में रखा जाएगा।",
-    "राशि उचित और वास्तविक होनी चाहिए। वह न इतनी अधिक हो कि प्रतिवादी पर असहनीय बोझ बने और न इतनी कम कि आवेदक अभाव में जीवन बिताने को विवश हो।",
-    "Hindu Adoptions and Maintenance Act की धारा 23 तथा Domestic Violence Act की धारा 20(2) के प्रासंगिक मानदंडों पर भी विचार किया जाएगा।",
-    "अतिरिक्त परिस्थितियों में पक्षकारों की आयु, रोजगार, निवास का अधिकार, पत्नी की अपनी आय और बच्चों की आवश्यकताएँ भी प्रासंगिक हो सकती हैं।"
-  ],
-  "source_reference": "Supreme Court judgment, Part B, Section III",
-  "verification_status": "Compared with government-hosted judgment text; paragraph range to be checked"
-}
- ],
-  "hindi_principles": [
-    "अंतरिम भरण-पोषण के आवेदन का यथासंभव नोटिस की तामील से 60 दिनों के भीतर निस्तारण किया जाना चाहिए, जहाँ संबंधित वैधानिक प्रावधान लागू हो।",
-    "आवेदक को संक्षिप्त आवेदन के साथ अपनी संपत्ति, आय और देनदारियों का शपथपत्र दाखिल करना चाहिए।",
-    "प्रतिवादी को अधिकतम चार सप्ताह में जवाब और संपत्ति, आय तथा देनदारियों का शपथपत्र दाखिल करना चाहिए।",
-    "शपथपत्र दाखिल करने के लिए सामान्यतः दो से अधिक अवसर नहीं दिए जाने चाहिए।",
-    "जानबूझकर और अनुचित विलंब की स्थिति में न्यायालय प्रतिवादी का बचाव समाप्त करने पर विचार कर सकता है।",
-    "शपथपत्र दाखिल होने के बाद अंतरिम भरण-पोषण आवेदन का कारणयुक्त आदेश चार से छह महीने के भीतर करने का प्रयास किया जाना चाहिए।"
-  ],
-  "verification_status": "Compared with original judgment text"
-}
-],
-
-    "overall_hindi_summary": "सर्वोच्च न्यायालय ने भरण-पोषण से संबंधित विभिन्न कानूनों के अंतर्गत चलने वाली कार्यवाहियों में एकरूपता लाने के लिए व्यापक दिशानिर्देश जारी किए। न्यायालय ने संपत्ति और देनदारियों के खुलासे, अंतरिम भरण-पोषण, राशि निर्धारित करने के मापदंड, आवेदन दाखिल करने की तारीख से भरण-पोषण और आदेशों के प्रवर्तन पर महत्वपूर्ण निर्देश दिए।",
-    "source_url": "https://cdnbbsr.s3waas.gov.in/s3ec030cd6a652ed1f7811192db1f700c8/uploads/2023/11/2023111681.pdf",
-    "source_type": "Government-hosted judgment PDF",
-    "verification_status": "Judgment source identified; Hindi summaries require paragraph-wise legal review"
-  }
-
-{
-  "part": "Part B",
-  "section": "IV",
-  "heading": "Date from which Maintenance to be awarded",
-  "judgment_paragraphs": "Section IV",
-  "legal_provision": "Section 125(2), Code of Criminal Procedure, 1973",
-  "hindi_principles": [
-    "CrPC की धारा 125(2) के अनुसार मजिस्ट्रेट भरण-पोषण आदेश को आदेश की तारीख से या आवेदन दाखिल करने की तारीख से प्रभावी कर सकता है।",
-    "सर्वोच्च न्यायालय ने निर्देश दिया कि भरण-पोषण के सभी मामलों में सामान्यतः आवेदन दाखिल करने की तारीख से भरण-पोषण दिया जाएगा।",
-    "इस निर्देश का उद्देश्य न्यायिक कार्यवाही में लगने वाले समय के कारण आश्रित पक्ष को होने वाली आर्थिक कठिनाई से बचाना है।"
-  ],
-  "source_reference": "Rajnesh v. Neha & Anr., 2020 INSC 631, Part B, Section IV",
-  "verification_status": "Compared with original judgment text"
-}
-
-{
-  "part": "Part B",
-  "section": "V",
-  "heading": "Enforcement of orders of maintenance",
-  "printed_pages": "49-53",
-  "judgment_references": [
-    "Part B, Section V(i)",
-    "Part B, Section V(ii)",
-    "Part B, Discussion and Directions on Enforcement"
-  ],
-  "legal_provisions": [
-    "Section 28A, Hindu Marriage Act, 1955",
-    "Section 20(6), Protection of Women from Domestic Violence Act, 2005",
-    "Section 128, Code of Criminal Procedure, 1973",
-    "Section 125(3), Code of Criminal Procedure, 1973",
-    "Sections 51, 55, 58, 60 and Order XXI, Code of Civil Procedure, 1908"
-  ],
-  "hindi_principles": [
-    "भरण-पोषण के आदेश का निष्पादन संबंधित अधिनियम के प्रावधानों के अनुसार किया जा सकता है।",
-    "Hindu Marriage Act के अंतर्गत पारित आदेश के निष्पादन के लिए धारा 28A तथा Family Courts Act की धारा 18 के साथ CPC की प्रक्रिया लागू हो सकती है।",
-    "Domestic Violence Act के अंतर्गत पारित मौद्रिक राहत के आदेश के प्रवर्तन के लिए धारा 20(6) का सहारा लिया जा सकता है।",
-    "CrPC की धारा 125 के अंतर्गत भरण-पोषण आदेश का अनुपालन न होने पर धारा 125(3) के अनुसार वसूली और निर्धारित परिस्थितियों में कारावास की प्रक्रिया अपनाई जा सकती है।",
-    "भरण-पोषण आदेश को सिविल न्यायालय की धन-डिक्री की तरह CPC की धाराओं 51, 55, 58, 60 और Order XXI के अनुसार लागू कराया जा सकता है।",
-    "प्रतिवादी का बचाव समाप्त करना अंतिम उपाय है। ऐसा आदेश तभी विचारणीय है जब अवज्ञा जानबूझकर और गंभीर हो तथा न्यायालय के सामने उचित परिस्थितियाँ हों।",
-    "जानबूझकर न्यायालय के आदेश की अवज्ञा पर उचित न्यायालय में अवमानना की कार्यवाही शुरू की जा सकती है।"
-  ],
-  "important_caution": "Striking off defence की शक्ति को CrPC Section 125 की कार्यवाही में स्वतः उपलब्ध न मानें। मूल निर्णय में इस संबंध में सीमाएँ स्पष्ट की गई हैं।",
-  "source_reference": "Rajnesh v. Neha & Anr., 2020 INSC 631, Part B, Section V",
-  "verification_status": "Compared with original judgment text"
-}
-
-{
-  "part": "Part B",
-  "section": "VI",
-  "heading": "Final Directions",
-  "printed_pages": "54-55",
-  "constitutional_provision": "Article 142, Constitution of India",
-  "directions": [
-    {
-      "clause": "(a)",
-      "topic": "Overlapping Jurisdiction",
-      "hindi_summary": "अलग-अलग कानूनों के अंतर्गत भरण-पोषण के दावे किए जाने पर पहले की कार्यवाही में दी गई राशि का समायोजन किया जाएगा। आवेदक को पिछली कार्यवाही और उसमें पारित आदेशों का खुलासा करना अनिवार्य है।"
-    },
-    {
-      "clause": "(b)",
-      "topic": "Disclosure of Assets and Liabilities",
-      "hindi_summary": "सभी भरण-पोषण कार्यवाहियों में दोनों पक्षों को निर्णय के साथ संलग्न निर्धारित प्रारूप के अनुसार संपत्ति और देनदारियों का शपथपत्र दाखिल करना होगा।"
-    },
-    {
-      "clause": "(c)",
-      "topic": "Criteria for Quantum of Maintenance",
-      "hindi_summary": "न्यायालय भरण-पोषण की राशि निर्धारित करते समय Part B Section III में बताए गए मानदंडों पर विचार करेगा। ये मानदंड अंतिम या संपूर्ण सूची नहीं हैं।"
-    },
-    {
-      "clause": "(d)",
-      "topic": "Date of Maintenance",
-      "hindi_summary": "सभी भरण-पोषण मामलों में राशि आवेदन दाखिल करने की तारीख से दी जाएगी।"
-    },
-    {
-      "clause": "(e)",
-      "topic": "Enforcement and Execution",
-      "hindi_summary": "भरण-पोषण आदेश का प्रवर्तन, जहाँ लागू हो, HMA की धारा 28A, DV Act की धारा 20(6), CrPC की धारा 128 तथा CPC के धन-डिक्री निष्पादन संबंधी प्रावधानों के अनुसार किया जा सकता है।"
-    }
-  ],
-  "source_reference": "Rajnesh v. Neha & Anr., 2020 INSC 631, Part B, Section VI",
-  "verification_status": "Compared with original judgment text"
-}
-
-{
-  "part": "Part B",
-  "section": "VI",
-  "heading": "Final Directions",
-  "printed_pages": "54-55",
-  "constitutional_provision": "Article 142, Constitution of India",
-  "directions": [
-    {
-      "clause": "(a)",
-      "topic": "Overlapping Jurisdiction",
-      "hindi_summary": "अलग-अलग कानूनों के अंतर्गत भरण-पोषण के दावे किए जाने पर पहले की कार्यवाही में दी गई राशि का समायोजन किया जाएगा। आवेदक को पिछली कार्यवाही और उसमें पारित आदेशों का खुलासा करना अनिवार्य है।"
-    },
-    {
-      "clause": "(b)",
-      "topic": "Disclosure of Assets and Liabilities",
-      "hindi_summary": "सभी भरण-पोषण कार्यवाहियों में दोनों पक्षों को निर्णय के साथ संलग्न निर्धारित प्रारूप के अनुसार संपत्ति और देनदारियों का शपथपत्र दाखिल करना होगा।"
-    },
-    {
-      "clause": "(c)",
-      "topic": "Criteria for Quantum of Maintenance",
-      "hindi_summary": "न्यायालय भरण-पोषण की राशि निर्धारित करते समय Part B Section III में बताए गए मानदंडों पर विचार करेगा। ये मानदंड अंतिम या संपूर्ण सूची नहीं हैं।"
-    },
-    {
-      "clause": "(d)",
-      "topic": "Date of Maintenance",
-      "hindi_summary": "सभी भरण-पोषण मामलों में राशि आवेदन दाखिल करने की तारीख से दी जाएगी।"
-    },
-    {
-      "clause": "(e)",
-      "topic": "Enforcement and Execution",
-      "hindi_summary": "भरण-पोषण आदेश का प्रवर्तन, जहाँ लागू हो, HMA की धारा 28A, DV Act की धारा 20(6), CrPC की धारा 128 तथा CPC के धन-डिक्री निष्पादन संबंधी प्रावधानों के अनुसार किया जा सकता है।"
-    }
-  ],
-  "source_reference": "Rajnesh v. Neha & Anr., 2020 INSC 631, Part B, Section VI",
-  "verification_status": "Compared with original judgment text"
-}
 ]
