@@ -1,1 +1,33 @@
-[]
+
+[
+  {
+    "id": 1,
+    "case_title": "Rajnesh v. Neha & Anr.",
+    "court": "Supreme Court of India",
+    "case_number": "Criminal Appeal No. 730 of 2020",
+    "decision_date": "2020-11-04",
+    "neutral_citation": "2020 INSC 631",
+    "subject": "Family Law",
+    "sub_subject": "Maintenance",
+    "legal_provisions": [
+      "Section 125 CrPC",
+      "Protection of Women from Domestic Violence Act, 2005",
+      "Hindu Marriage Act, 1955",
+      "Hindu Adoptions and Maintenance Act, 1956"
+    ],
+    "judges": [
+      "Justice Indu Malhotra",
+      "Justice R. Subhash Reddy"
+    ],
+    "legal_principles": [
+      "Overlapping maintenance proceedings",
+      "Interim maintenance",
+      "Criteria for determining maintenance",
+      "Date from which maintenance is payable",
+      "Enforcement of maintenance orders"
+    ],
+    "source_url": "https://cdnbbsr.s3waas.gov.in/s3ec04e0126439e08ddfbdf4faa952dc91/uploads/2024/07/2024072220.pdf",
+    "source_type": "Government-hosted judgment PDF",
+    "verification_status": "Source identified; metadata requires review"
+  }
+]
